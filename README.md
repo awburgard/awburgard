@@ -23,21 +23,7 @@ Based in St. Louis. I write software, essays, and fiction—and care about what 
   </tr>
 </table>
 
-## My studio
-
-<a href="https://solito.studio">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/solito-wordmark-light.svg">
-    <img src="assets/solito-wordmark.svg" alt="Sólito" width="220">
-  </picture>
-</a>
-
-**[Sólito LLC](https://solito.studio)** is my independent AI consulting and software engineering studio. Have an idea for an AI feature? I work directly with clients to scope it, build it, and integrate it into their products and workflows.
-
 ## The scenic route
 
 Exercise science → seminary → software. An unusual route, but people have always been the through line. Away from code, I write [essays and fiction](https://substack.com/@austinburgard1).
 
-## Say hello
-
-Have something you want to build? [austin@solito.studio](mailto:austin@solito.studio)
